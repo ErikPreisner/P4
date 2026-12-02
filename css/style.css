@@ -1,0 +1,150 @@
+/* DEVELOPER: Erik Preisner, IS117-001, Fall 2026 */
+
+/* General styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fc;
+    color: #24364b;
+    margin: 0;
+
+    /* Sticky footer layout */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navigation */
+.main-nav {
+    background-color: #183b5b;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #b9ddff !important;
+}
+
+/* Homepage hero */
+.hero-section {
+    background: linear-gradient(135deg, #e5f0fa, #c5dced);
+    padding: 70px 0;
+}
+
+.hero-section h1 {
+    color: #183b5b;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    line-height: 1.7;
+}
+
+.hero-watch {
+    max-height: 350px;
+    object-fit: contain;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #347db5;
+    border-color: #347db5;
+}
+
+.btn-primary:hover {
+    background-color: #245c87;
+    border-color: #245c87;
+}
+
+/* Product cards */
+.product-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: contain;
+    background-color: #e8f1f8;
+    padding: 15px;
+}
+
+.card-title {
+    color: #183b5b;
+    font-weight: bold;
+}
+
+/* Call to action */
+.cta-section {
+    background-color: #347db5;
+    color: white;
+}
+
+/* Interior page content */
+.interior-header {
+    background-color: #dceaf6;
+    padding: 45px 0;
+    text-align: center;
+}
+
+.content-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Contact form */
+.contact-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Footer */
+.site-footer {
+    background-color: #183b5b;
+    color: white;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-watch {
+        max-height: 250px;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+}

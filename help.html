@@ -1,0 +1,154 @@
+<!-- DEVELOPER: Erik Preisner, IS117-001, Fall 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Tracker Watch | Help Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark main-nav">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">▲ GPS Tracker Watch</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="sports.html" data-bs-toggle="dropdown">Sports</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="sports.html">All Sports</a></li>
+                        <li><a class="dropdown-item" href="running.html">Running</a></li>
+                        <li><a class="dropdown-item" href="swimming.html">Swimming</a></li>
+                        <li><a class="dropdown-item" href="hiking.html">Hiking</a></li>
+                        <li><a class="dropdown-item" href="cycling.html">Cycling</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="services.html" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                        <li><a class="dropdown-item" href="repair.html">Repair</a></li>
+                        <li><a class="dropdown-item active" href="help.html">Help Center</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="interior-header">
+    <div class="container">
+        <h1>Help Center</h1>
+        <p>Find answers to common questions about GPS watches.</p>
+    </div>
+</header>
+
+<main class="container content-section">
+
+    <h2 class="mb-4">Frequently Asked Questions</h2>
+
+    <div class="accordion" id="helpAccordion">
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionOne">
+                    What does GPS do on a watch?
+                </button>
+            </h2>
+            <div id="questionOne" class="accordion-collapse collapse show"
+                 data-bs-parent="#helpAccordion">
+                <div class="accordion-body">
+                    GPS can help a watch record your location, routes, and distance during outdoor activities.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionTwo">
+                    How do I charge my watch?
+                </button>
+            </h2>
+            <div id="questionTwo" class="accordion-collapse collapse"
+                 data-bs-parent="#helpAccordion">
+                <div class="accordion-body">
+                    Use the charging cable that came with your watch. Follow the charging instructions provided with your device.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionThree">
+                    Can I use my watch for different sports?
+                </button>
+            </h2>
+            <div id="questionThree" class="accordion-collapse collapse"
+                 data-bs-parent="#helpAccordion">
+                <div class="accordion-body">
+                    Many GPS watches support different activities. Available tracking features depend on the watch model.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionFour">
+                    What should I do if my watch is not working?
+                </button>
+            </h2>
+            <div id="questionFour" class="accordion-collapse collapse"
+                 data-bs-parent="#helpAccordion">
+                <div class="accordion-body">
+                    Check your watch's instructions for troubleshooting. If you still need help, contact our support team.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionFive">
+                    How can I get repair help?
+                </button>
+            </h2>
+            <div id="questionFive" class="accordion-collapse collapse"
+                 data-bs-parent="#helpAccordion">
+                <div class="accordion-body">
+                    Visit our Repair page to learn about requesting assistance.
+                    <a href="repair.html">View Repair Services</a>.
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+        <h2>Still Have Questions?</h2>
+        <p>Contact us and we will help you find an answer.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+    </div>
+
+</main>
+
+<footer class="site-footer mt-auto">
+    <div class="container text-center">
+        <p>&copy; Erik Preisner | 10/27/2026 | <a href="#">Terms of Service</a> | <a href="#">Privacy Statement</a></p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
